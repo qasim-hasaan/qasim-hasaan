@@ -5,17 +5,19 @@
 
 I design and build web products end to end: interfaces with real-time 3D and motion, and the APIs, databases and staff tools that keep them running. I care about what people notice (type, motion, how a page holds up on a phone) as much as what they don't: permissions checked on the server, migrations, tests and accessibility checks.
 
+**[Portfolio](https://qasim-portfolio-seven.vercel.app)**
+
 ## Selected work
 
 <a href="https://github.com/qasim-hasaan/carbon-customs"><img src="assets/carbon-customs.webp" alt="Carbon Customs homepage: a real-time 3D render of a red Ferrari 458 behind the headline Engineered Obsession" width="100%"></a>
 
 ### Carbon Customs
 
-Website and staff platform for a fictional showroom and performance workshop. A WebGL customization studio, server-side showroom search, service booking that holds a bay until staff confirm it, custom-build requests with photo uploads, and a role-based admin for bookings, customers, quotes, inventory and site content.
+Website and staff platform for a fictional showroom and performance workshop. The WebGL studio lets visitors configure a Ferrari 458 and share the build by URL. The platform also handles showroom search, service booking, custom-build requests with photo uploads, and a role-based dashboard for staff.
 
 `React 19` `TypeScript` `Three.js` `GSAP` `Tailwind CSS` `Postgres` `Vercel Functions` `Playwright`
 
-**[Live site](https://carbon-customs-iota.vercel.app)** · [Repository](https://github.com/qasim-hasaan/carbon-customs)
+**[Live site](https://carbon-customs-iota.vercel.app)** · [Repository](https://github.com/qasim-hasaan/carbon-customs) · [Case study](https://qasim-portfolio-seven.vercel.app/work/carbon-customs)
 
 <br>
 
