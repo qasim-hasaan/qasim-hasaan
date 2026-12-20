@@ -9,7 +9,7 @@ I design and build web products end to end: interfaces with real-time 3D and mot
 
 ## Selected work
 
-<a href="https://github.com/qasim-hasaan/carbon-customs"><img src="assets/carbon-customs.webp" alt="Carbon Customs homepage: a real-time 3D render of a red Ferrari 458 behind the headline Engineered Obsession" width="100%"></a>
+<a href="https://github.com/qasim-hasaan/carbon-customs"><img src="assets/carbon-customs-home.webp" alt="Carbon Customs homepage showing a red Ferrari 458 Spider, the Engineered Obsession headline and an Enter Studio button" width="100%"></a>
 
 ### Carbon Customs
 
