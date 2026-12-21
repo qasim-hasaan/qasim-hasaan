@@ -33,7 +33,7 @@ A campus seat-finder prototype with a map, search and filters, 90-minute booking
 
 ### PawPal
 
-Pet-care research and interface design from a six-person university team. The case study follows how surveys and interviews shaped mobile screens for daily care, wellness records and service booking.
+I researched and designed PawPal as a solo university project. Surveys and interviews shaped 38 mobile mockups covering daily care, wellness records and service booking.
 
 [Case study](https://qasim-portfolio-seven.vercel.app/work/pawpal)
 
