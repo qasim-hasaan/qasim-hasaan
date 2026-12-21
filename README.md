@@ -13,23 +13,29 @@ I design and build web products end to end: interfaces with real-time 3D and mot
 
 ### Carbon Customs
 
-Website and staff platform for a fictional showroom and performance workshop. The WebGL studio lets visitors configure a Ferrari 458 and share the build by URL. The platform also handles showroom search, service booking, custom-build requests with photo uploads, and a role-based dashboard for staff.
+Website and staff platform for a fictional showroom and performance workshop. Visitors can configure a Ferrari 458 Spider in the WebGL studio, try paint and finish combinations, and share the build by URL. The platform also handles showroom search, service booking, custom-build requests with photo uploads, and a role-based dashboard for staff.
 
 `React 19` `TypeScript` `Three.js` `GSAP` `Tailwind CSS` `Postgres` `Vercel Functions` `Playwright`
 
-**[Live site](https://carbon-customs-iota.vercel.app)** · [Repository](https://github.com/qasim-hasaan/carbon-customs) · [Case study](https://qasim-portfolio-seven.vercel.app/work/carbon-customs)
+**[Try the 3D studio](https://carbon-customs-iota.vercel.app/configurator)** · [Live site](https://carbon-customs-iota.vercel.app) · [Repository](https://github.com/qasim-hasaan/carbon-customs) · [Case study](https://qasim-portfolio-seven.vercel.app/work/carbon-customs)
 
 <br>
 
-<a href="https://github.com/qasim-hasaan/StudySpot-App"><img src="assets/studyspot.webp" alt="StudySpot homepage: a search box beside a live campus map of open seats per study space" width="100%"></a>
+<a href="https://github.com/qasim-hasaan/StudySpot-App"><img src="assets/studyspot-campus.webp" alt="StudySpot homepage with a search box and a campus map showing simulated open seats in each room" width="100%"></a>
 
 ### StudySpot
 
-Find a free study seat on campus before walking there. Live seat counts for every space, search and filters, 90-minute bookings with a QR pass, and a staff portal for seat counts, opening hours and closures. Database rules keep students and staff apart.
+A campus seat-finder prototype with a map, search and filters, 90-minute bookings with QR passes, and staff tools for seat counts, hours and closures. On the public site, each space updates its simulated count on its own schedule, and bookings are saved in the browser.
 
 `JavaScript` `Supabase` `Vite` `node:test`
 
-**[Live site](https://studyspot-app-seven.vercel.app)** · [Repository](https://github.com/qasim-hasaan/StudySpot-App)
+**[Try StudySpot](https://studyspot-app-seven.vercel.app)** · [Repository](https://github.com/qasim-hasaan/StudySpot-App) · [Case study](https://qasim-portfolio-seven.vercel.app/work/studyspot)
+
+### PawPal
+
+Pet-care research and interface design from a six-person university team. The case study follows how surveys and interviews shaped mobile screens for daily care, wellness records and service booking.
+
+[Case study](https://qasim-portfolio-seven.vercel.app/work/pawpal)
 
 ## Toolbox
 
