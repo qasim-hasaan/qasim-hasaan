@@ -13,7 +13,7 @@ I design and build web products end to end: interfaces with real-time 3D and mot
 
 ### Carbon Customs
 
-Website and staff platform for a fictional showroom and performance workshop. Visitors can configure a Ferrari 458 Spider in the WebGL studio, try paint and finish combinations, and share the build by URL. The platform also handles showroom search, service booking, custom-build requests with photo uploads, and a role-based dashboard for staff.
+Website and staff platform for a fictional showroom and performance workshop. Visitors can configure a Ferrari 458 Spider in the WebGL studio, pick one of six livery editions or their own paint and finish, and share the build by URL. The platform also handles showroom search, service booking, custom-build requests with photo uploads, and a role-based dashboard for staff.
 
 `React 19` `TypeScript` `Three.js` `GSAP` `Tailwind CSS` `Postgres` `Vercel Functions` `Playwright`
 
@@ -53,6 +53,6 @@ What these projects are actually built with.
 
 ## Currently exploring
 
-- Real-time 3D on the web: product configurators, materials generated in code, and studio lighting in Three.js.
+- Real-time 3D on the web: product configurators, materials and livery graphics projected in shaders, and studio lighting in Three.js.
 - Full-stack TypeScript on serverless platforms, with the same handler running locally and in production.
 - Testing what users actually see: browser journeys, layout checks and automated accessibility audits.
