@@ -33,7 +33,7 @@ A showroom and workshop platform for a fictional car business. Visitors configur
     <td width="50%" valign="top">
       <a href="https://qasim-portfolio-seven.vercel.app/work/pawpal"><img src="assets/pawpal-cover.webp" alt="Five screens of the PawPal app: moments, wellness, today's plan, services and a pet profile" width="100%"></a>
       <h3>PawPal</h3>
-      <p>A private pet-care planner that works offline. A solo university project, taken from surveys and interviews to a working app.</p>
+      <p>A private pet-care planner that works offline. A university project, taken from surveys and interviews to a working app.</p>
       <p><sub>Flutter · Dart · JavaScript</sub></p>
       <p><b><a href="https://qasim-portfolio-seven.vercel.app/work/pawpal">Case study</a></b> &nbsp;·&nbsp; <a href="https://github.com/qasim-hasaan/PawPal">Code</a></p>
     </td>
