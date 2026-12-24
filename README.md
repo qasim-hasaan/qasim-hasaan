@@ -3,7 +3,7 @@
   <img alt="Qasim Hasaan, IT student and creative developer in Bangkok, Thailand." src="assets/hero-light.webp" width="100%">
 </picture>
 
-I'm an Information Technology student at Siam University. I design and build web products from the first screen to the database, and I'm looking for an IT internship.
+I'm an Information Technology student at Siam University. I design and build web products from the first screen to the database.
 
 **[Portfolio](https://qasim-portfolio-seven.vercel.app)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/qasim-h-55a774424/)** &nbsp;·&nbsp; **[Email](mailto:qasimhasaan1@gmail.com)**
 
