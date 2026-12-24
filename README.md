@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.webp">
-  <img alt="Qasim Hasaan, IT student and creative developer in Bangkok, Thailand. Open to IT internships." src="assets/hero-light.webp" width="100%">
+  <img alt="Qasim Hasaan, IT student and creative developer in Bangkok, Thailand." src="assets/hero-light.webp" width="100%">
 </picture>
 
 I'm an Information Technology student at Siam University. I design and build web products from the first screen to the database, and I'm looking for an IT internship.
