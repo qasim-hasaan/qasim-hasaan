@@ -1,58 +1,47 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img alt="Qasim, creative developer: design-led web products, real-time 3D interfaces and the full stack behind them" src="assets/banner-light.png" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.webp">
+  <img alt="Qasim Hasaan, IT student and creative developer in Bangkok, Thailand. Open to IT internships." src="assets/hero-light.webp" width="100%">
 </picture>
 
-I design and build web products end to end: interfaces with real-time 3D and motion, and the APIs, databases and staff tools that keep them running. I care about what people notice (type, motion, how a page holds up on a phone) as much as what they don't: permissions checked on the server, migrations, tests and accessibility checks.
+I'm an Information Technology student at Siam University. I design and build web products from the first screen to the database, and I'm looking for an IT internship.
 
-**[Portfolio](https://qasim-portfolio-seven.vercel.app)**
+**[Portfolio](https://qasim-portfolio-seven.vercel.app)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/qasim-h-55a774424/)** &nbsp;·&nbsp; **[Email](mailto:qasimhasaan1@gmail.com)**
 
 ## Selected work
 
-<a href="https://github.com/qasim-hasaan/carbon-customs"><img src="assets/carbon-customs-home.webp" alt="Carbon Customs homepage showing a red Ferrari 458 Spider, the Engineered Obsession headline and an Enter Studio button" width="100%"></a>
+<a href="https://carbon-customs-iota.vercel.app"><img src="assets/carbon-customs-cover.webp" alt="Carbon Customs homepage with a red Ferrari 458 Spider and the headline Engineered Obsession" width="100%"></a>
 
 ### Carbon Customs
 
-Website and staff platform for a fictional showroom and performance workshop. Visitors can configure a Ferrari 458 Spider in the WebGL studio, pick one of six livery editions or their own paint and finish, and share the build by URL. The platform also handles showroom search, service booking, custom-build requests with photo uploads, and a role-based dashboard for staff.
+A showroom and workshop platform for a fictional car business. Visitors configure a Ferrari 458 Spider in real-time 3D and book services; staff run everything from a role-based dashboard.
 
-`React 19` `TypeScript` `Three.js` `GSAP` `Tailwind CSS` `Postgres` `Vercel Functions` `Playwright`
+<sub>React · TypeScript · Three.js · Postgres · Playwright</sub>
 
-**[Try the 3D studio](https://carbon-customs-iota.vercel.app/configurator)** · [Live site](https://carbon-customs-iota.vercel.app) · [Repository](https://github.com/qasim-hasaan/carbon-customs) · [Case study](https://qasim-portfolio-seven.vercel.app/work/carbon-customs)
+**[Try the 3D studio](https://carbon-customs-iota.vercel.app/configurator)** &nbsp;·&nbsp; [Case study](https://qasim-portfolio-seven.vercel.app/work/carbon-customs) &nbsp;·&nbsp; [Code](https://github.com/qasim-hasaan/carbon-customs)
 
 <br>
 
-<a href="https://github.com/qasim-hasaan/StudySpot-App"><img src="assets/studyspot-campus.webp" alt="StudySpot homepage with a search box and a campus map showing simulated open seats in each room" width="100%"></a>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://studyspot-app-seven.vercel.app"><img src="assets/studyspot-cover.webp" alt="StudySpot homepage with a search box and a campus map of open seats" width="100%"></a>
+      <h3>StudySpot</h3>
+      <p>A campus seat finder with a map, 90-minute bookings, QR passes and a staff portal. The public prototype uses simulated seat counts.</p>
+      <p><sub>JavaScript · Supabase · Vite</sub></p>
+      <p><b><a href="https://studyspot-app-seven.vercel.app">Try it</a></b> &nbsp;·&nbsp; <a href="https://qasim-portfolio-seven.vercel.app/work/studyspot">Case study</a> &nbsp;·&nbsp; <a href="https://github.com/qasim-hasaan/StudySpot-App">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://qasim-portfolio-seven.vercel.app/work/pawpal"><img src="assets/pawpal-cover.webp" alt="Five screens of the PawPal app: moments, wellness, today's plan, services and a pet profile" width="100%"></a>
+      <h3>PawPal</h3>
+      <p>A private pet-care planner that works offline. A solo university project, taken from surveys and interviews to a working app.</p>
+      <p><sub>Flutter · Dart · JavaScript</sub></p>
+      <p><b><a href="https://qasim-portfolio-seven.vercel.app/work/pawpal">Case study</a></b> &nbsp;·&nbsp; <a href="https://github.com/qasim-hasaan/PawPal">Code</a></p>
+    </td>
+  </tr>
+</table>
 
-### StudySpot
+## What I work with
 
-A campus seat-finder prototype with a map, search and filters, 90-minute bookings with QR passes, and staff tools for seat counts, hours and closures. On the public site, each space updates its simulated count on its own schedule, and bookings are saved in the browser.
-
-`JavaScript` `Supabase` `Vite` `node:test`
-
-**[Try StudySpot](https://studyspot-app-seven.vercel.app)** · [Repository](https://github.com/qasim-hasaan/StudySpot-App) · [Case study](https://qasim-portfolio-seven.vercel.app/work/studyspot)
-
-### PawPal
-
-I researched and designed PawPal as a solo university project. Surveys and interviews shaped 38 mobile mockups covering daily care, wellness records and service booking.
-
-[Case study](https://qasim-portfolio-seven.vercel.app/work/pawpal)
-
-## Toolbox
-
-What these projects are actually built with.
-
-| | |
-| --- | --- |
-| **Languages** | TypeScript, JavaScript, SQL, HTML, CSS |
-| **Front end** | React, React Router, Vite, Tailwind CSS |
-| **3D and motion** | Three.js (glTF, PBR materials), GSAP, Lenis |
-| **Back end** | Node.js, Vercel Functions, Zod |
-| **Data** | PostgreSQL (Neon, PGlite), Supabase (Auth, row-level security) |
-| **Quality** | node:test, Playwright, axe-core, oxlint, GitHub Actions |
-| **Hosting** | Vercel (Functions, Blob, Cron) |
-
-## Currently exploring
-
-- Real-time 3D on the web: product configurators, materials and livery graphics projected in shaders, and studio lighting in Three.js.
-- Full-stack TypeScript on serverless platforms, with the same handler running locally and in production.
-- Testing what users actually see: browser journeys, layout checks and automated accessibility audits.
+**Interfaces** &nbsp; React, Next.js, Three.js, Tailwind CSS, GSAP, Flutter<br>
+**Behind them** &nbsp; TypeScript, Node.js, PostgreSQL, Supabase, Vercel<br>
+**Checks** &nbsp; Playwright, axe accessibility tests, GitHub Actions
