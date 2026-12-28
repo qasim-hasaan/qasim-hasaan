@@ -5,7 +5,7 @@
 
 I'm an Information Technology student at Siam University. I design and build web products from the first screen to the database.
 
-**[Portfolio](https://qasim-portfolio-seven.vercel.app)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/qasim-h-55a774424/)** &nbsp;·&nbsp; **[Email](mailto:qasimhasaan1@gmail.com)**
+**[Portfolio](https://qasim-portfolio-seven.vercel.app)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/qasim-h-55a774424/)** &nbsp;·&nbsp; **[Email](mailto:qhasaan.tech@gmail.com)**
 
 ## Selected work
 
