@@ -1,28 +1,48 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.webp">
-  <img alt="Qasim Hasaan, IT student and creative developer in Bangkok, Thailand." src="assets/hero-light.webp" width="100%">
+  <img alt="The name Qasim Hasaan in the sky above a 3D model of the Siam University campus in Bangkok" src="assets/hero-light.webp" width="100%">
 </picture>
 
-I'm an Information Technology student at Siam University. I design and build web products from the first screen to the database.
+### IT student & creative developer in Bangkok
+
+I study Information Technology at Siam University, and I design and build apps and websites from the first screen to the database. The campus above comes from one of them, my app Smart Campus. Switch GitHub between light and dark to see it by day and by night.
 
 **[Portfolio](https://qasim-portfolio-seven.vercel.app)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/qasim-h-55a774424/)** &nbsp;·&nbsp; **[Email](mailto:qhasaan.tech@gmail.com)**
 
-## Selected work
-
-<a href="https://carbon-customs-iota.vercel.app"><img src="assets/carbon-customs-cover.webp" alt="Carbon Customs homepage with a red Ferrari 458 Spider and the headline Engineered Obsession" width="100%"></a>
-
-### Carbon Customs
-
-A showroom and workshop platform for a fictional car business. Visitors configure a Ferrari 458 Spider in real-time 3D and book services; staff run everything from a role-based dashboard.
-
-<sub>React · TypeScript · Three.js · Postgres · Playwright</sub>
-
-**[Try the 3D studio](https://carbon-customs-iota.vercel.app/configurator)** &nbsp;·&nbsp; [Case study](https://qasim-portfolio-seven.vercel.app/work/carbon-customs) &nbsp;·&nbsp; [Code](https://github.com/qasim-hasaan/carbon-customs)
-
 <br>
+
+## Apps
 
 <table>
   <tr>
+    <td width="50%" valign="top">
+      <a href="https://qasim-portfolio-seven.vercel.app/work/smart-campus"><img src="assets/smart-campus-cover.webp" alt="The 3D campus with two phone screens of the Smart Campus app" width="100%"></a>
+      <h3>Smart Campus</h3>
+      <p>A walkable 3D campus with directions, problem reports that an office answers, and a directory. University project, shown with sample data.</p>
+      <p><sub>Flutter · Dart · three.js · Firebase</sub></p>
+      <p><b><a href="https://qasim-portfolio-seven.vercel.app/work/smart-campus">Case study</a></b> &nbsp;·&nbsp; Private code</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://qasim-portfolio-seven.vercel.app/work/pawpal"><img src="assets/pawpal-cover.webp" alt="Five screens of the PawPal app: moments, wellness, today's plan, services and a pet profile" width="100%"></a>
+      <h3>PawPal</h3>
+      <p>A private pet-care planner that works offline. University project, taken from surveys and interviews to a working app.</p>
+      <p><sub>Flutter · Dart · JavaScript</sub></p>
+      <p><b><a href="https://qasim-portfolio-seven.vercel.app/work/pawpal">Case study</a></b> &nbsp;·&nbsp; <a href="https://github.com/qasim-hasaan/PawPal">Code</a></p>
+    </td>
+  </tr>
+</table>
+
+## Web platforms
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://carbon-customs-iota.vercel.app"><img src="assets/carbon-customs-cover.webp" alt="Carbon Customs homepage with a red Ferrari 458 Spider and the headline Engineered Obsession" width="100%"></a>
+      <h3>Carbon Customs</h3>
+      <p>A showroom and workshop for a fictional car business: a real-time 3D car studio, service booking and a staff dashboard with roles.</p>
+      <p><sub>React · TypeScript · three.js · Postgres</sub></p>
+      <p><b><a href="https://carbon-customs-iota.vercel.app/configurator">Try the 3D studio</a></b> &nbsp;·&nbsp; <a href="https://qasim-portfolio-seven.vercel.app/work/carbon-customs">Case study</a> &nbsp;·&nbsp; <a href="https://github.com/qasim-hasaan/carbon-customs">Code</a></p>
+    </td>
     <td width="50%" valign="top">
       <a href="https://studyspot-app-seven.vercel.app"><img src="assets/studyspot-cover.webp" alt="StudySpot homepage with a search box and a campus map of open seats" width="100%"></a>
       <h3>StudySpot</h3>
@@ -30,18 +50,19 @@ A showroom and workshop platform for a fictional car business. Visitors configur
       <p><sub>JavaScript · Supabase · Vite</sub></p>
       <p><b><a href="https://studyspot-app-seven.vercel.app">Try it</a></b> &nbsp;·&nbsp; <a href="https://qasim-portfolio-seven.vercel.app/work/studyspot">Case study</a> &nbsp;·&nbsp; <a href="https://github.com/qasim-hasaan/StudySpot-App">Code</a></p>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://qasim-portfolio-seven.vercel.app/work/pawpal"><img src="assets/pawpal-cover.webp" alt="Five screens of the PawPal app: moments, wellness, today's plan, services and a pet profile" width="100%"></a>
-      <h3>PawPal</h3>
-      <p>A private pet-care planner that works offline. A university project, taken from surveys and interviews to a working app.</p>
-      <p><sub>Flutter · Dart · JavaScript</sub></p>
-      <p><b><a href="https://qasim-portfolio-seven.vercel.app/work/pawpal">Case study</a></b> &nbsp;·&nbsp; <a href="https://github.com/qasim-hasaan/PawPal">Code</a></p>
-    </td>
   </tr>
 </table>
 
+## Portfolio
+
+**[qasim-portfolio-seven.vercel.app](https://qasim-portfolio-seven.vercel.app)** &nbsp; The case studies behind these projects, in Next.js with one hand-written stylesheet. [Code](https://github.com/qasim-hasaan/qasim-portfolio)
+
 ## What I work with
 
-**Interfaces** &nbsp; React, Next.js, Three.js, Tailwind CSS, GSAP, Flutter<br>
-**Behind them** &nbsp; TypeScript, Node.js, PostgreSQL, Supabase, Vercel<br>
+**Apps** &nbsp; Flutter, Dart, Firebase<br>
+**Web** &nbsp; React, Next.js, TypeScript, Tailwind CSS, GSAP<br>
+**3D** &nbsp; three.js, WebGL<br>
+**Data** &nbsp; PostgreSQL, Supabase, Firestore, Node.js<br>
 **Checks** &nbsp; Playwright, axe accessibility tests, GitHub Actions
+
+<sub>Map data in the campus model © OpenStreetMap contributors.</sub>
