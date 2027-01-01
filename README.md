@@ -65,4 +65,4 @@ I study Information Technology at Siam University, and I design and build apps a
 **Data** &nbsp; PostgreSQL, Supabase, Firestore, Node.js<br>
 **Checks** &nbsp; Playwright, axe accessibility tests, GitHub Actions
 
-<sub>Map data in the campus model © OpenStreetMap contributors.</sub>
+<sub>© 2026–2027 Qasim Hasaan. My projects are public to read, not to reuse: please ask first. Map data in the campus model © OpenStreetMap contributors.</sub>
