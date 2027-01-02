@@ -1,11 +1,11 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.webp">
-  <img alt="The name Qasim Hasaan in the sky above a 3D model of the Siam University campus in Bangkok" src="assets/hero-light.webp" width="100%">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.webp">
+  <img alt="Qasim Hasaan. I design and build a campus you can walk through in 3D, a car studio you can paint in, a pet planner that works offline and a seat finder for busy students." src="assets/hero.webp" width="100%">
 </picture>
 
 ### IT student & creative developer in Bangkok
 
-I study Information Technology at Siam University, and I design and build apps and websites from the first screen to the database. The campus above comes from one of them, my app Smart Campus. Switch GitHub between light and dark to see it by day and by night.
+I study Information Technology at Siam University, and I design and build apps and websites from the first screen to the database. Four of them are in the banner above and on this page.
 
 **[Portfolio](https://qasim-portfolio-seven.vercel.app)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/qasim-h-55a774424/)** &nbsp;·&nbsp; **[Email](mailto:qhasaan.tech@gmail.com)**
 
@@ -65,4 +65,4 @@ I study Information Technology at Siam University, and I design and build apps a
 **Data** &nbsp; PostgreSQL, Supabase, Firestore, Node.js<br>
 **Checks** &nbsp; Playwright, axe accessibility tests, GitHub Actions
 
-<sub>© 2026–2027 Qasim Hasaan. The code of my projects is private. Please ask before you reuse anything shown here. Map data in the campus model © OpenStreetMap contributors.</sub>
+<sub>© 2026–2027 Qasim Hasaan. The code of my projects is private. Please ask before you reuse anything shown here. Map data in Smart Campus © OpenStreetMap contributors.</sub>
